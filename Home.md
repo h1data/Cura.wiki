@@ -80,6 +80,8 @@ msgstr "プリンターを追加(&A)..."
 | raft top | ラフト上層部 |
 | support interface | サポート境界面 |
 | wall | ウォール |
+| adhere | 接着 |
+| adhesion | 接着 |
 
 ## 参考
 
