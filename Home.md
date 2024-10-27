@@ -8,7 +8,7 @@
 
 ### 1. ファイルメニュー用ショートカットキー `&X` は、`訳語(&X)` とする<br>
 :x: `msgstr "&ファイル"`<br>
-' `msgstr "ファイル(&F)"`
+:white_check_mark: `msgstr "ファイル(&F)"`
 
 ### 2. 改行する場合、行末に `\n` を付ける
 
@@ -18,7 +18,7 @@ msgstr "CuraはUltiMakerおよびコミュニティの協力によって開発�
 "Curaは以下の素晴らしいオープンソースプロジェクトを使用しています:"
 ```
 
-'
+:white_check_mark:
 ```
 msgstr ""
 "CuraはUltiMakerおよびコミュニティの協力によって開発されています。\n"
@@ -27,7 +27,32 @@ msgstr ""
 
 ### 3. 項目、ボタンの表記は体言止めにする
 :x: `msgstr "新しいものを作成する"`<br>
-' `msgstr "新規作成"`
+:white_check_mark: `msgstr "新規作成"`
+
+### 4. 句点は「,」ではなく「、」を使う
+
+### 5. 丸括弧の使い方
+
+5.1. 単位の場合<br>
+半角にして、単語との間に半角空白を入れる。
+```
+msgid "Base (mm)"
+msgstr "ベース (mm)"
+```
+
+5.2. 文中の補足の場合<br>
+全角括弧にして、単語との間に空白を入れない。
+```
+msgid "Force layer view compatibility mode (restart required)"
+msgstr "レイヤービュー互換モードを強制（再起動が必要）"
+```
+
+5.3. メニューショートカットの場合<br>
+半角括弧にして、単語との間に空白を入れない。
+```
+msgid "&Add Printer..."
+msgstr "プリンターを追加(&A)..."
+```
 
 ## 用語集
 
@@ -42,9 +67,20 @@ msgstr ""
 | preference | プレファレンス |
 | profile | プロファイル |
 | retract | 引き戻し |
+| expansion | 拡張 |
+| infill overlap | インフィル重複 |
+| line spacing | ライン間隔 |
+| prime tower | プライムタワー |
+| raft base | ラフト土台 |
+| raft interface | ラフト境界面 |
+| raft middle | ラフト中間層 |
+| raft surface | ラフト表面 |
+| raft top | ラフト上層部 |
+| support interface | サポート境界面 |
+| wall | ウォール |
 
 ## 参考
 
 * [GNU gettext](https://www.gnu.org/software/gettext/)
 * [JTF日本語標準スタイルガイド(翻訳用）](https://www.jtf.jp/tips/styleguide)
-* [スライサー Ultimaker CURA 設定完全攻略](https://note.com/y_labo/n/nee490a276494) (気付いていなかった誤訳の指摘あり。バージョンアップ時に拾います。。)
+* [スライサー Ultimaker CURA 設定完全攻略](https://note.com/y_labo/n/nee490a276494)
