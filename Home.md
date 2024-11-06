@@ -66,11 +66,11 @@ msgstr "プリンターを追加(&A)..."
 | extrusion path | 造形パス |
 | material | 材料 |
 | platform | プラットフォーム |
-| preference | プレファレンス |
+| preference | 環境設定 |
 | profile | プロファイル |
 | retract | 引き戻し |
 | expansion | 拡張 |
-| infill overlap | インフィル重複 |
+| infill overlap | インフィルの重なり |
 | line spacing | ライン間隔 |
 | prime tower | プライムタワー |
 | raft base | ラフト土台 |
@@ -88,3 +88,4 @@ msgstr "プリンターを追加(&A)..."
 * [GNU gettext](https://www.gnu.org/software/gettext/)
 * [JTF日本語標準スタイルガイド(翻訳用）](https://www.jtf.jp/tips/styleguide)
 * [スライサー Ultimaker CURA 設定完全攻略](https://note.com/y_labo/n/nee490a276494)
+* [3Dプリンターのいろは（リコー）](https://blogs.ricoh.co.jp/3dp/)
