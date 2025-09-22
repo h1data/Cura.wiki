@@ -83,6 +83,18 @@ msgstr "プリンターを追加(&A)..."
 | adhere | 接着 |
 | adhesion | 接着 |
 
+## （備忘録）新バージョンのブランチをフォークリポジトリに追加する手順
+``` sh
+# 初回のみ
+git remote add upstream git@github.com:Ultimaker/Cura.git
+git fetch upstream
+
+# 新バージョンのブランチをフォークブランチに追加
+git checkout -b 5.xx upstream/5.xx
+git push origin 5.xx
+```
+[GitHubでfork時に取得し忘れたブランチを取得する](https://scrapbox.io/karlley/GitHub%E3%81%A7fork%E6%99%82%E3%81%AB%E5%8F%96%E5%BE%97%E3%81%97%E5%BF%98%E3%82%8C%E3%81%9F%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B) より
+
 ## 参考
 
 * [GNU gettext](https://www.gnu.org/software/gettext/)
