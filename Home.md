@@ -87,9 +87,9 @@ msgstr "プリンターを追加(&A)..."
 ``` sh
 # 初回のみ
 git remote add upstream git@github.com:Ultimaker/Cura.git
-git fetch upstream
 
 # 新バージョンのブランチをフォークブランチに追加
+git fetch upstream
 git checkout -b 5.xx upstream/5.xx
 git push origin 5.xx
 ```
