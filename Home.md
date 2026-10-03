@@ -82,6 +82,9 @@ msgstr "プリンターを追加(&A)..."
 | wall | ウォール |
 | adhere | 接着 |
 | adhesion | 接着 |
+| inset | はめこみ |
+| bottom surface | 底面 |
+| top surface | 上面 |
 
 ## （備忘録）新バージョンのブランチをフォークリポジトリに追加する手順
 ``` sh
