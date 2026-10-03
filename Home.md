@@ -86,7 +86,15 @@ msgstr "プリンターを追加(&A)..."
 | bottom surface | 底面 |
 | top surface | 上面 |
 
-## （備忘録）新バージョンのブランチをフォークリポジトリに追加する手順
+## 備忘録
+
+### poファイルをmoファイルに変換
+``` sh
+msgfmt cura.po -o cura.mo
+```
+[msgfmt(1) — Linux manual page](https://man7.org/linux/man-pages/man1/msgfmt.1.html)
+
+### 新バージョンのブランチをフォークリポジトリに追加する手順
 ``` sh
 # 初回のみ
 git remote add upstream git@github.com:Ultimaker/Cura.git
