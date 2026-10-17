@@ -85,6 +85,8 @@ msgstr "プリンターを追加(&A)..."
 | inset | はめこみ |
 | bottom surface | 底面 |
 | top surface | 上面 |
+| flow (amount) | 流量 |
+| flow compensation | 流量補正 |
 
 ## 備忘録
 
